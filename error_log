@@ -1,0 +1,5 @@
+[05-Jun-2026 02:50:41 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'daelovel_sistemnotaris2.users' doesn't exist in /home/daelovel/public_html/sistemnotaris/index.php:17
+Stack trace:
+#0 /home/daelovel/public_html/sistemnotaris/index.php(17): PDO->prepare()
+#1 {main}
+  thrown in /home/daelovel/public_html/sistemnotaris/index.php on line 17
